@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PixelCraft</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Pixel Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">
+        PixelCraft
+    </h1>
+
+    <h2>
+
+    Original Image
+
+</h2>
+
+<section class="canvas-card">
+
+    <canvas id="originalCanvas"></canvas>
+
+    <video id="cameraPreview" autoplay playsinline hidden></video>
+
+    <canvas id="captureCanvas" hidden></canvas>
+
+    <div class="overlay" id="uploadOverlay">
+
+        <button id="upload-btn">
+            Upload Image
+        </button>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            hidden
+        >
+
+        <button id="camera-btn">
+            Take Picture
+        </button>
+
+        <button id="capture-btn" hidden>
+            Capture
+        </button>
+
+    </div>
+
+</section>
+
+<section class="pixel-section">
+
+    <div class="pixel-container">
+
+        <div id="hover-info">
+
+            Hover over a pixel
+
+        </div>
+
+<div class="canvas-card" id="pixel-card">
+
+    <!-- Actual pixelated image -->
+    <canvas id="pixelCanvas"></canvas>
+
+    <!-- Hover / Selection Layer -->
+    <canvas id="overlayCanvas"></canvas>
+
+</div>
+
+    </div>
+
+    <aside class="sidebar">
+
+        <h3>
+
+            Pixel Size
+
+        </h3>
+
+        <button class="size-btn active" data-size="16">16 × 16</button>
+
+        <button class="size-btn" data-size="32">32 × 32</button>
+
+        <button class="size-btn" data-size="64">64 × 64</button>
+
+        <button id="download-btn">
+
+            Download
+
+        </button>
+
+    </aside>
+
+</section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/canvas.js') }}"></script>
+<script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+<script src="{{ url_for('static', filename='js/hover.js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+
+</html>

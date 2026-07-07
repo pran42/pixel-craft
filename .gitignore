@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv1/
+
+# Uploaded images
+static/uploads/*
+
+# Generated pixel images
+static/generated/*
+
+# Keep the folders
+!static/uploads/.gitkeep
+!static/generated/.gitkeep
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
